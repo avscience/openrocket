@@ -103,7 +103,7 @@ public class MotorClusterState {
 	}
 
 	public double getPropellantMass(final double motorTime) {
-		return (motor.getPropellantMass(motorTime) - motor.getBurnoutMass());
+		return motor.getPropellantMass(motorTime);
 	}
 
 	public MotorMount getMount() {
